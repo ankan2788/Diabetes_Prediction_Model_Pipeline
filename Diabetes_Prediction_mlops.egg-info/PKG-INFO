@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: Diabetes-Prediction-mlops
+Version: 0.0.1
+Author: Ankan
+Requires-Dist: python-dotenv
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: pymongo[srv]==3.6
+Requires-Dist: certifi
+Requires-Dist: pymongo
+Dynamic: author
+Dynamic: requires-dist
